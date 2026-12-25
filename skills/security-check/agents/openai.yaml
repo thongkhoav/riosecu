@@ -1,0 +1,6 @@
+interface:
+  display_name: "Security Check"
+  short_description: "Check security read-only and verify security claims"
+  default_prompt: "Use $security-check to verify this security report against the live system and tell me what to correct."
+policy:
+  allow_implicit_invocation: true
